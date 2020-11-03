@@ -32,9 +32,6 @@
   * _Alates reede pärastlõunast peale nädala viimaseid tunde peaks näitama järgmist tööpäeva_
   * _Tunni komponent: lahti klikates vajadusel võimalik kuvada infot detailsemalt (vt [Figma](https://www.figma.com/file/QegFWhJzta9KLojfA8HF7T/Tunniplaan?node-id=0%3A1))_
 
-* Tunniplaani nädala vaade (lihtsustatud versioon)
-  * Lihtne ülevaade nädala koormusest
-
 * Otsing ja lemmikud
   * Üks otsingukast kuhu võib kirjutada ruum, rühm, õpetaja
   * Fuzzy search - pakub vastuseid trükkimise ajal
@@ -43,6 +40,9 @@
   * Näitab lemmikute nimekirja
   * Lemmikuid lisada tunniplaani vaatest
   * Lemmikuid saab kustutada otsingu vaates olevast nimekirjast
+
+* Tunniplaani nädala vaade (lihtsustatud versioon)
+  * Lihtne ülevaade nädala koormusest
 
 * Koosoleku planeerimine
   * Üks otsingukast kuhu võib kirjutada ruum, rühm, õpetaja
