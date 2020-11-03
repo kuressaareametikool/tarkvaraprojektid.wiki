@@ -1,4 +1,26 @@
-**Mobiilivaate kirjeldus**
+> ### Sisukord
+> 1. [Ajakava](#ajakava)
+> 2. [Mobiilivaate kirjeldus](#mobiilivaate-kirjeldus)
+> 3. [Wireframe](#wireframe)
+> 4. [Tunniplaani API](#tunniplaani-api)
+
+<br>
+
+# Ajakava
+* K 12.45 - ...
+  * **13.00** Ülesande tutvustus ruumis **K208**
+  * Suurte tiimide kohtumine, tutvumine, ülesande analüüs, töökorralduse planeerimine, küsimuste püstitamine ja välja kirjutamine, suhtluskanalite ja töövahendite kokku leppimine ja seadistamine
+  * Väikeste tiimide töö organiseerimine ja ülesannete jagamine
+  * **15.00** Tiimi liidrite koosolek (küsimused mentorile ja parimad praktikad) **K207**
+* N 8.30 - ...
+  * Hommikul (10.00) ja pärastlõunal (14.30) igal tiimil eraldi konsultatsioon elava järjekorra alusel, osaleb kolm inimest (igast väikesest tiimist üks), esitletakse töö hetkeseisu **K201**
+* R 8.30 - 12.00
+  * Töötava lahenduse kokku panek ja viimistlemine, failide upitamine, esitluse vormistamine
+  * **10.00** Esitlused **K208**
+
+<br>
+
+# Mobiilivaate kirjeldus
 
 * Tunniplaani päeva vaade (avaneb esimesena)
   * Käimasolev tund on esile toodud
@@ -29,3 +51,13 @@
   * Otsingu nupp mis viib praeguse nädala vaatesse
 
 **Kirjeldust lugeda koos wireframe'ga!**
+
+<br>
+
+# Wireframe
+https://www.figma.com/proto/lm7BO9bwtzEubBHL5B3kmQ/Wireframe?node-id=26%3A1&scaling=scale-down
+
+<br>
+
+# Tunniplaani API
+https://be.ta19heinsoo.itmajakas.ee/
