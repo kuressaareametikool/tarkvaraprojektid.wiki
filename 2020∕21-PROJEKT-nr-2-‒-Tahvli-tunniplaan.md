@@ -57,6 +57,8 @@
 # Wireframe
 https://www.figma.com/proto/lm7BO9bwtzEubBHL5B3kmQ/Wireframe?node-id=26%3A1&scaling=scale-down
 
+Figma tööfail: https://github.com/kuressaareametikool/tarkvaraprojektid/blob/master/project-files/2020-2__tunniplaan/TA-Projekt__20-2__Tunniplaan-wireframe.fig
+
 <br>
 
 # Tunniplaani API
