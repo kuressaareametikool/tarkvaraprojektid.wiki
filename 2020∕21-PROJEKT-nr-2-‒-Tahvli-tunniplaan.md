@@ -3,6 +3,7 @@
 > 2. [Mobiilivaate kirjeldus](#mobiilivaate-kirjeldus)
 > 3. [Wireframe](#wireframe)
 > 4. [Tunniplaani API](#tunniplaani-api)
+> 5. [Esitlus](#esitlus)
 
 <br>
 
@@ -63,3 +64,21 @@ Figma tööfail: https://github.com/kuressaareametikool/tarkvaraprojektid/blob/m
 
 # Tunniplaani API
 https://be.ta19heinsoo.itmajakas.ee/
+
+<br>
+
+# Esitlus
+  * Aega **5 minutit**, mille jooksul esitleb iga lõigu esindaja järgnevat
+    * Figma prototüüp
+    * Rakendus
+    * GitHubi projekt
+    * Readme
+    * Igaü tiimi liige ütleb vastused kolmele esitatud küsimusele (vt alla)
+  * Slaidide asemel Readme, mis sisaldab
+    * Tiimi liikmete nimed
+    * Link Figmale (avalik)
+    * Link rakendusele
+    * Iga tiimi liikme nime ja vastuseid kolmele küsimusele
+      * Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas
+      * Üks pehme oskus, mida õppisin ja endas arendasin
+      * Üks tehniline oskus, mida õppisin ja endas arendasin
