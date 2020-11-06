@@ -73,7 +73,7 @@ https://be.ta19heinsoo.itmajakas.ee/
     * Rakendus
     * GitHubi projekt
     * Readme
-    * Igaü tiimi liige ütleb vastused kolmele esitatud küsimusele (vt alla)
+    * Iga tiimi liige ütleb vastused kolmele esitatud küsimusele (vt alla)
   * Slaidide asemel Readme, mis sisaldab
     * Tiimi liikmete nimed
     * Link Figmale (avalik)
