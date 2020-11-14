@@ -4,4 +4,5 @@
   * Slack tekstipõhiseks sõnumivahetuseks (võimaldab teha projekti meeskonna jaoks gruppe)
   * Teams videokõnedeks
   * GitHub projektihalduseks
-  * 
+  * ok jee
+* paarisprogemine distantsilt
