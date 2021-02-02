@@ -43,6 +43,7 @@
   * Laevade pommitamine  
   * Hangman, Pong ja muud kahe-mängija mängud  
   * Privat chat raknedus  
+  * Mitme kasutaja joonistusmäng
   * ...  
 
 <br>
