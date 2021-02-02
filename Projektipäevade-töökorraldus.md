@@ -1,6 +1,8 @@
 *  Kui puudud, anna teada.  
-*  Distantsilt panustamise valmisolek tähendab töötavat mikrofoni ja kaamerat ja aega.  
-*  Soovitluslikud töövahendid, mida oleme valmis kasutama (st tean paroole ja on juba installitud)
+*  Distantsilt panustamise valmisolek tähendab töötavat mikrofoni, kaamerat ja aega.  
+*  Töö distantsilt eeldab mõlemalt poolelt võrdselt panustamist. Sageli ka tööd paaris, kus füüsiliselt meeskonna juures viibiv paariline teeb eemal oleva tiimiliikmega Teamsi kõne, kus saab jagada ekraani, heli ja videot.
+
+* Töövahendid, mida kasutame (on installitud, olen sisse logitud, teavitused on sisse lülitatud):
 > * Slack tekstipõhiseks sõnumivahetuseks (võimaldab teha projekti meeskonna jaoks gruppe)
 > * Teams videokõnedeks
-> * GitHub projektihalduseks
+> * GitHub projektihalduseks ja koodi jagamiseks
