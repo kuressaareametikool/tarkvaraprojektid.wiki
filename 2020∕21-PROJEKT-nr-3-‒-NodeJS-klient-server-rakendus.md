@@ -32,10 +32,18 @@
 <br>
 
 # U:lesande püstitus  
+  * Etteantud Node.js ja Socket.io koodibaasi peale luua edasiarendatud rakendus, mis kasutab klient-server tehnoloogiat    
+  * Lahendada ära ette antud taskid  
+  * Õppida uusi ja kinnistada olemasolevaid teadmisi :)  
 
 <br>
 
 # Näiteks  
+  * Viktoriini läbi viimise rakendus  
+  * Laevade pommitamine  
+  * Hangman, Pong ja muud kahe-mängija mängud  
+  * Privat chat raknedus  
+  * ...  
 
 <br>
 
