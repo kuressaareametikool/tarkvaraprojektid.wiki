@@ -39,7 +39,7 @@
 <br>
 
 # Näiteks  
-  * Viktoriini läbi viimise rakendus [User](https://www.figma.com/proto/VORIp7D9aLEI1cHPNMbllT/Musaviktor?node-id=12%3A0&scaling=contain) [Admin](https://www.figma.com/proto/VORIp7D9aLEI1cHPNMbllT/Musaviktor?node-id=5%3A12&scaling=min-zoom) 
+  * Viktoriini läbi viimise rakendus [User](https://www.figma.com/proto/VORIp7D9aLEI1cHPNMbllT/Musaviktor?node-id=0%3A3&scaling=contain) | [Admin](https://www.figma.com/proto/VORIp7D9aLEI1cHPNMbllT/Musaviktor?node-id=5%3A12&scaling=min-zoom) 
   * Laevade pommitamine  
   * Hangman, Pong ja muud kahe-mängija mängud  
   * Privat chat raknedus  
