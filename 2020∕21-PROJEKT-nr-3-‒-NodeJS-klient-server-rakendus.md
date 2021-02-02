@@ -1,6 +1,6 @@
 > ### Sisukord
 > 1. [Ajakava](#ajakava)
-> 2. [Ülesande püstitus](#ülesande-püstitus)
+> 2. [Ülesande püstitus](#ulesande-püstitus)
 > 3. [Näiteks](#näiteks)
 > 4. [Rollid](#rollid)
 > 5. [Esitlus](#esitlus)
@@ -31,7 +31,7 @@
 
 <br>
 
-# Ülesande püstitus  
+# U:lesande püstitus  
 
 <br>
 
