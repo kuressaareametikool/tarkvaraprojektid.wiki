@@ -24,6 +24,10 @@ Vaja on kajastada järgmist infot **eesti** ja **inglise** keeles:
 - email: muuseum@saaremaamuuseum.ee
 - telefon: +372 455 4463
 
+### Sisuhaldus
+
+Muuseumi töötaja peaks saama ekraanil kuvatavat sisu üle veebi hallata
+
 ### Ekraan
 
 - Resolutsioon: FullHD 
