@@ -38,6 +38,9 @@ Muuseumi töötaja peaks saama ekraanil kuvatavat sisu üle veebi hallata
 
 - stilistikas võib soovi korral kasutada inspiratsiooni muuseumi [kodulehelt](http://www.saaremaamuuseum.ee/), aga esmatähtis on info selgus ja loetavus
 
+
+***
+
 ### Lisafunktsioonid / nice-to-have
 
 Kui aega üle jääb ja igavaks kisub, või pole tiimi liikmetele ülesandeid jagada, võib mõelda järgmiste lisafunktsionaalsuste peale:
