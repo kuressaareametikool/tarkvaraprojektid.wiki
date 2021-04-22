@@ -37,3 +37,15 @@ Muuseumi töötaja peaks saama ekraanil kuvatavat sisu üle veebi hallata
 ### Stilistika
 
 - stilistikas võib soovi korral kasutada inspiratsiooni muuseumi [kodulehelt](http://www.saaremaamuuseum.ee/), aga esmatähtis on info selgus ja loetavus
+
+### Lisafunktsioonid / nice-to-have
+
+Kui aega üle jääb ja igavaks kisub, või pole tiimi liikmetele ülesandeid jagada, võib mõelda järgmiste lisafunktsionaalsuste peale:
+
+#### 📺 Screensaver
+
+Et vältida ekraani nn "sisse kõrbemist", võiks mingi intervalliga üle ekraani joosta mingi muudatus. Üritustega seda probleemi pole, aga info võib kuude viisi olla muutumatu ühe koha peal.
+
+#### 🧮 Counter/indikaator
+
+Üritustel võiks olla mingi visuaalne indikaator, mis näitab, mitu plakatit kokku on. Kõige lihtsam variant mingi 1/6 , 2/6 ... 6/6, aga seda saab ka muul moel edasi anda.
