@@ -1,4 +1,3 @@
-# Esitlus  
   * Aega **5 minutit**, mille jooksul tutvustab iga lõigu esindaja järgnevat  
     * Wireframe  
     * Rakendus  
