@@ -22,7 +22,7 @@
 
 ## Ajakava
 - E 12:45 - ...
-  - **12:45** Ülesande tutvustus ruumis **K208**
+  - **12:45** Ülesande tutvustus ruumis ~~**K208**~~ **K206**
   - Tiimide kohtumine, tutvumine, küsimuste püstitamine ja *kirja panemine*, suhtluskanalite ja töövahendite kokku leppimine ja seadistamine
   - Tiimisiseste töögruppide loomine, tööülesannete jagamine 
   - Arenduskeskkonna seadistamine
