@@ -10,7 +10,7 @@
 * Github
 * projektihaldus/protsess/töövõtted
 
-### [Tiimid]() ← TODO: link tiimidesse
+### [Tiimid](https://docs.google.com/spreadsheets/d/18JTwlj7a3pdn-ptqKqWpsdmlLT5V1PXN1cFxio0DZ0A/edit#gid=0)
 
 > ### Sisukord
 > 1. [Ajakava](#ajakava)
