@@ -69,11 +69,6 @@ Luua virtuaalne instrument (hiiu kannel), mis mängib helisid serverist tulevate
 
 <br>
 
-## Rollid  
-  * ...  
-
-<br>
-
 ## Esitlus  
   * Aega **15 minutit**, mille jooksul esitletakse oma instrumente LIVE kontserdina
     * Rakendus  
