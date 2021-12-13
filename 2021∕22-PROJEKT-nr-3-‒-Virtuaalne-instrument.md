@@ -1,5 +1,5 @@
 ## Eesmärgid: 
-* projektihaldus/protsess/töövõtted
+
 * tiimitöö
 * analüüs/planeerimine 
 * DevOps
@@ -8,8 +8,9 @@
 * Python
 * HTML/CSS
 * Github
+* projektihaldus/protsess/töövõtted
 
-### [Tiimid]() TODO: link tiimidesse
+### [Tiimid]() ← TODO: link tiimidesse
 
 > ### Sisukord
 > 1. [Ajakava](#ajakava)
@@ -28,16 +29,16 @@
     - Vajalike repode ja raamistike install ja töökorda seadmine lokaalses arenduskeskkonnas
     - Arduino ehitamine
   - **15:00** Tiimi esindajate koosolek (ruum selgub jooksvalt) 
-  - Töö käib  
+  - Töö jätkub  
 
 - T 8:30 - ...
   - Töö käib  
-  - 
+  - Täpsemad vahekohtumiste ajad lepime kokku jooksvalt alates kolmapäeva hommikust
 
 - K 8:30 - ...
   - ~~**9:00** on repo main harus veavaba versioon, mida on võimalik testida~~
   - Töötava lahenduse kokku panek ja viimistlemine, failide upitamine, README faili koostamine, esitluse planeerimine
-  - **12:45** Esitlused **K208**. Jõulukontsert omaloodud instrumentidel.
+  - **12:45** Esitlused **K208**. Jõulukontsert omaloodud instrumentidel. 🎅🎉🎹🥳😹
 
 <br>
 
