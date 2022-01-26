@@ -1,9 +1,9 @@
-## Eesmärgid: 
+## Õpieesmärgid: 
 
 * tiimitöö (igas tiimis on üks inimene eemalt)
-* analüüs/planeerimine 
 * API ja dokumentatsiooni lugemine
-* Javascript
+* tarkvara analüüs/planeerimine 
+* JavaScript
 * JavaScript library kasutamine (näiteks Chart.js)
 * Github
 * projektihaldus/protsess/töövõtted
@@ -20,8 +20,8 @@
 
 ## Ajakava
 - K 12:45 - ...
-  - **12:45** Ülesande tutvustus ruumis **K208*
-  - Tiimide kohtumine, tutvumine, küsimuste püstitamine ja *kirja panemine*, suhtluskanalite ja töövahendite kokku leppimine ja seadistamine, teemaga tutvumine ja probleemi leidmine, arutelu  
+  - **12:45** Ülesande tutvustus ruumis **K208**
+  - Tiimide kohtumine, tutvumine, küsimuste püstitamine ja *kirja panemine*, suhtluskanalite ja töövahendite kokku leppimine ja seadistamine, teemaga tutvumine, probleemide leidmine ja arutelu  
 
 - N 8:30 - ...
   - Algab probleemile lahenduse otsimine  
