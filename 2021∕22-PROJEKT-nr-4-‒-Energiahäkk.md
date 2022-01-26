@@ -13,7 +13,7 @@
 > ### Sisukord
 > 1. [Ajakava](#ajakava)
 > 2. [Ülesandepüstitus](#ulesandepüstitus)
-> 3. [Rollid](#rollid)
+> 3. [Inspiratsiooniks](#inspiratsiooniks)
 > 4. [Esitlus](#esitlus)
 
 <br>
@@ -36,10 +36,18 @@
 
 ## U:lesandepüstitus
 
-Luua virtuaalne instrument (hiiu kannel), mis mängib helisid serverist tulevate signaalide peale. Ülesanne koosneb mitmest eri komponendist, igaüks on eraldi repos. Seal on ka täpsemad instruktsioonid.
+Süveneda energiatemaatikasse ja proovida aru saada, milliseid enerigaga seotud andmeid on APIde kaudu võimalik kätte saada. Nende andmete abil leida probleem ja probleemi lahendava rakenduse prototüüp. Andmeid esitleda graafikute abil. Graafikute joonistamiseks võib kasutada mõnda JS library't, näiteks [Chart.js](https://www.chartjs.org/)
 
+<br>
 
+## Inspiratsiooniks
 
+* [Masinõppe näide ilma andmetega](https://keras.io/examples/timeseries/timeseries_weather_forecasting/)
+* [Energia tootmise ja tarbmise kliimamõju](https://app.electricitymap.org/map)
+* [entso-e Transparency Platform](https://transparency.entsoe.eu/dashboard/show)
+* [Baltic Transparency Dashboard](https://baltic.transparency-dashboard.eu/documentation/api)
+* [Collection of links and example implementations how to get and use energy related data](https://github.com/Haigutus/energy_open_data)
+* [Eelmise Wiki](https://github.com/Haigutus/energy_open_data/wiki)
 
 <br>
 
