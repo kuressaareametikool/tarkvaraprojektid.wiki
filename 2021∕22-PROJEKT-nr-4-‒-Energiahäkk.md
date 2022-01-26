@@ -42,6 +42,7 @@ Süveneda energiatemaatikasse ja proovida aru saada, milliseid enerigaga seotud 
 
 ## Inspiratsiooniks
 
+* [Elering Live](https://dashboard.elering.ee/et)
 * [Masinõppe näide ilma andmetega](https://keras.io/examples/timeseries/timeseries_weather_forecasting/)
 * [Energia tootmise ja tarbmise kliimamõju](https://app.electricitymap.org/map)
 * [entso-e Transparency Platform](https://transparency.entsoe.eu/dashboard/show)
