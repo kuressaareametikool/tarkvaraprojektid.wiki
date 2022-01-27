@@ -49,6 +49,8 @@ Süveneda energiatemaatikasse ja proovida aru saada, milliseid enerigaga seotud 
 * [Baltic Transparency Dashboard](https://baltic.transparency-dashboard.eu/documentation/api)
 * [Collection of links and example implementations how to get and use energy related data](https://github.com/Haigutus/energy_open_data)
 * [Eelmise Wiki](https://github.com/Haigutus/energy_open_data/wiki)
+* [Personaliseeritud andmed (keeruline liidestada)](https://www.estfeed.eu/en/home#join-block)
+* [Tootmise ja planeeritud tootmise andmed määratud perioodis](https://dashboard.elering.ee/assets/api-doc.html#/system-controller/getSystemWithPlanUsingGET)
 
 <br>
 
