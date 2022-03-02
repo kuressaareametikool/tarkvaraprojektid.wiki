@@ -15,7 +15,7 @@
 <br>
 
 ## Ajakava
-- K 12:45 - ...
+- K  
   - **12:45** Ülesande tutvustus ruumis **K208**
   - Tiimide kohtumine, tutvumine, küsimuste püstitamine ja *kirja panemine*, suhtluskanalite ja töövahendite kokku leppimine ja seadistamine, teemaga tutvumine, probleemide leidmine ja arutelu  
   - K 15:00 - Koosolek - kohtumine kliendiga ruumis **K207**. Kaks tiimi korraga, tiimist kaks esindajat. Infosüsteemi valiku esialgne tutvustus. Esmane funktsionaalsuse kooskõlastamine. Kasutaja rollide kinnitamine.
