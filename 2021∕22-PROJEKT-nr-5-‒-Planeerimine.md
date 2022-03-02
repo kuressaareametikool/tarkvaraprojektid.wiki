@@ -51,7 +51,7 @@ Teha infosüsteemile tarkvara analüüs.
 ## Inspiratsiooniks
 
 * [TA-20 ja TAK-20 infosüsteemi analüüs 26.11.2020](https://github.com/PriitPuppart/TarkvaraanalyysTA20/wiki/Tunniarvestuse-Infos%C3%BCsteemi-lahenduse)  
-* [TA-21 ja TAK-21 infosüsteemi analüüs 16.02.2022](https://github.com/kuressaareametikool/ressursiplaneerija-tarkvara-anal-s/wiki/Tarkvara-anal%C3%BC%C3%BCs)  
+* [TA-21 ja TAK-21 infosüsteemi analüüs 16.02.2022](https://github.com/kuressaareametikool/ressursiplaneerija-tarkvara-analyys/wiki/Tarkvara-anal%C3%BC%C3%BCs)  
 
 ### Mõned ideed  
 
