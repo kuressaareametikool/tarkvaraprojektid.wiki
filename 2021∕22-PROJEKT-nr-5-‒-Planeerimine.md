@@ -4,7 +4,7 @@
 * dokumenteerimine
 * Github / Jira
 
-### [Tiimid](https://docs.google.com/spreadsheets/d/1Kl3mGs0dwLYPoF91L3Pwll3rh8VzDKnVrsLmr9HVQik/edit?usp=sharing)
+### [Tiimid](https://docs.google.com/spreadsheets/d/1nwZCbQIUa4MhpDdz24MhZydMDThgM7BwWfq7RzRknKI/edit?usp=sharing)
 
 > ### Sisukord
 > 1. [Ajakava](#ajakava)
