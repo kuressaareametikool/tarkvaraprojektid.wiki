@@ -11,7 +11,11 @@ Kooli hoovi tuleb sügisest kahe puutetundliku ekraaniga infokiosk. Projekti ees
 - 8.30 kogunemine ruumis K206, tiimide moodustamine
 - 9.00 klient
 - 9.15 ülesande tutvustus 
-- 9.30 esmane analüüs tiimides, ülesandest aru saamine, tekkivate küsimuste _kirja panemine_
+- 9.30 esmane analüüs tiimides
+   - tiimi liikmetega tutvumine
+   - briifist aru saamine 
+   - tekkivate küsimuste **kirja panemine**
+- 10.30 asdasd
 
 #### 17. mai
 - see
@@ -71,5 +75,15 @@ Kooli hoovi tuleb sügisest kahe puutetundliku ekraaniga infokiosk. Projekti ees
 - **muudetavad teated** - sisuhaldus, kus saab muuta tekste/pilte/graafikat (vaja lahti kirjutada)
 - **majajuht** - interaktiivne majajuht (vaja lahti kirjutada)
 
-***
+
+## Ametikooli sümboolika
+
+- https://ametikool.ee/et/kooli-sumboolika
+- Seni kasutuses olnud kirjad
+    - Calibri – dokumentides ja kooli logol
+    - Signika – http://ancymonic.com/projects/Signika 
+- värvide, fontide jne valikul võib/tuleks teha (põhjendatud) muudatusi
+
+
+
 
