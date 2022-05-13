@@ -27,6 +27,8 @@ Kooli hoovis saab sügisest olema kahe puutetundliku ekraaniga infokiosk. Meie p
 
 ## Kahepoolne kiosk
 
+### Edasimüüja kirjeldus
+ 
 - Kioski korpus lukustatav, hingedel avatav 
 - Mõlemal küljel, 55"PCAP puutekraan (resolutsioon 1920x1080), eredus 4000 nitti, Vandaalikindel, turvaklaasiga
 - Sobitub linnaruumi
@@ -36,7 +38,7 @@ Kooli hoovis saab sügisest olema kahe puutetundliku ekraaniga infokiosk. Meie p
 - Kioskil kliimakorpus soojendus ja ventilatsioonisüsteemiga
 - Ajastatud automaatne sisse- ja väljalülitusfunktsioon. 
 
-## Spec
+### Tehniline Spec
 
 - Ühenduvus: LAN, WIFI, 3G
 - Ekraani sisemine meediamängija (ekraani kohta): Cortex A72 1.7GHz Quad Core CPU; Cortex A72 1.7GHz Quad-Core CPU; On-Chip Cache Memory: L1 Instruction Cache: 48KB LI Data Cache: 32KB L2 Cache: 2MB; Main Memory Interface: 2.5GB LPDDR4 1.5GHz 64bit, Storage (FDM) 8GB (3.88GB Occupied by O/S, 4.12GB Available); 
