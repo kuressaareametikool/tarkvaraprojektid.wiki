@@ -12,26 +12,38 @@
 
 
 
-## Algandmed
+## Spec
 
-### Raudvara
+### Kahepoolne kiosk
 
-- 2 tk
-- FullHD: 1080*1920 px
-- 55"
-- 9:16
-- puutetundlikud
+- Kioski korpus lukustatav, hingedel avatav Mõlemal küljel, 55"PCAP puutekraan (resolutsioon 1920x1080), eredus 4000 nitti, Vandaalikindel, turvaklaasiga
+- Sobitub linnaruumi
+- Elektrikaitse äikese ja vihma korral.
+- Lakitud ,Anti Graphity" värviga, värv vastavalt valitud RAL toonile.
+- IP65
+- Kioskil kliimakorpus soojendus ja ventilatsioonisüsteemiga
+- Ajastatud automaatne sisse- ja väljalülitusfunktsioon. 
+
+- Ühenduvus: LAN, WIFI, 3G
+- Ekraani sisemine meediamängija (ekraani kohta): Cortex A72 1.7GHz Quad Core CPU; Cortex A72 1.7GHz Quad-Core CPU; On-Chip Cache Memory: L1 Instruction Cache: 48KB LI Data Cache: 32KB L2 Cache: 2MB; Main Memory Interface: 2.5GB LPDDR4 1.5GHz 64bit, Storage (FDM) 8GB (3.88GB Occupied by O/S, 4.12GB Available); 
+- Operating System: Tizen 4.0 (VDLinux) 
+- Eraldi PC, intel i5, 8GB mälu, 250GB SSD, WIN10 professional 
+- Sisuhaldustarkvara Navori QL Professional, www.navori.com
+
+
+![](https://i.imgur.com/f9c52XM.jpeg)
 
 ### Asukoht
 
-- tõkkepuu juures, näod väravate poole
-- tee mockup ka
+- hoovis, tõkkepuu juures, näod väravate poole
+- teeme mockupi ka
 
 ### Haldus
 
 - Navori: https://www.navori.com/digital-signage-software/
 - 30-päeva tasuta demo, saab vajadusel katsetada 
 - on ka mingi QL API https://www.navori.com/digital-signage-application/external-app-control-api/
+- uurige lisa
 
 ### Moodulid
 
