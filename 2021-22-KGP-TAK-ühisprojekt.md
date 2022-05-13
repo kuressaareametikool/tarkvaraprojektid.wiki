@@ -1,6 +1,6 @@
 # Ametikooli infokiosk 
 
-Kooli hoovi tuleb sügisest kahe puutetundliku ekraaniga infokiosk. Projekti eesmärk on töötada välja disaini- ja arenduslahendused kioski sisu haldamiseks. 
+Kooli hoovis saab sügisest olema kahe puutetundliku ekraaniga infokiosk. Meie projekti eesmärk on töötada välja disaini- ja arenduslahendused kioski sisu haldamiseks. 
 
 ![](https://i.imgur.com/f9c52XM.jpeg)
 
