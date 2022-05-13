@@ -27,7 +27,8 @@ Kooli hoovis saab sügisest olema kahe puutetundliku ekraaniga infokiosk. Meie p
 
 ## Kahepoolne kiosk
 
-- Kioski korpus lukustatav, hingedel avatav Mõlemal küljel, 55"PCAP puutekraan (resolutsioon 1920x1080), eredus 4000 nitti, Vandaalikindel, turvaklaasiga
+- Kioski korpus lukustatav, hingedel avatav 
+- Mõlemal küljel, 55"PCAP puutekraan (resolutsioon 1920x1080), eredus 4000 nitti, Vandaalikindel, turvaklaasiga
 - Sobitub linnaruumi
 - Elektrikaitse äikese ja vihma korral.
 - Lakitud ,Anti Graphity" värviga, värv vastavalt valitud RAL toonile.
