@@ -1,5 +1,8 @@
-# Ametikooli infoekraanid 
+# Ametikooli infokiosk 
 
+Kooli hoovi tuleb sügisest kahe puutetundliku ekraaniga infokiosk. Projekti eesmärk on töötada välja disaini- ja arenduslahendused kioski sisu haldamiseks. 
+
+![](https://i.imgur.com/f9c52XM.jpeg)
 
 ## Ajakava
 
@@ -10,11 +13,15 @@
 - 9.15 ülesande tutvustus 
 - 9.30 esmane analüüs tiimides, ülesandest aru saamine, tekkivate küsimuste _kirja panemine_
 
+#### 17. mai
+- see
+- ja teine
+- 14.00 projekti tulemuste esitlemine tiimide kaupa
 
 
-## Spec
 
-### Kahepoolne kiosk
+
+## Kahepoolne kiosk
 
 - Kioski korpus lukustatav, hingedel avatav Mõlemal küljel, 55"PCAP puutekraan (resolutsioon 1920x1080), eredus 4000 nitti, Vandaalikindel, turvaklaasiga
 - Sobitub linnaruumi
@@ -24,19 +31,29 @@
 - Kioskil kliimakorpus soojendus ja ventilatsioonisüsteemiga
 - Ajastatud automaatne sisse- ja väljalülitusfunktsioon. 
 
+## Spec
+
 - Ühenduvus: LAN, WIFI, 3G
 - Ekraani sisemine meediamängija (ekraani kohta): Cortex A72 1.7GHz Quad Core CPU; Cortex A72 1.7GHz Quad-Core CPU; On-Chip Cache Memory: L1 Instruction Cache: 48KB LI Data Cache: 32KB L2 Cache: 2MB; Main Memory Interface: 2.5GB LPDDR4 1.5GHz 64bit, Storage (FDM) 8GB (3.88GB Occupied by O/S, 4.12GB Available); 
 - Operating System: Tizen 4.0 (VDLinux) 
 - Eraldi PC, intel i5, 8GB mälu, 250GB SSD, WIN10 professional 
 - Sisuhaldustarkvara Navori QL Professional, www.navori.com
 
+![](https://i.imgur.com/bTuxAen.png)
 
-![](https://i.imgur.com/f9c52XM.jpeg)
+
+
+
+
+
 
 ### Asukoht
 
 - hoovis, tõkkepuu juures, näod väravate poole
 - teeme mockupi ka
+
+
+
 
 ### Haldus
 
@@ -44,6 +61,9 @@
 - 30-päeva tasuta demo, saab vajadusel katsetada 
 - on ka mingi QL API https://www.navori.com/digital-signage-application/external-app-control-api/
 - uurige lisa
+
+
+
 
 ### Moodulid
 
