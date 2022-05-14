@@ -82,9 +82,11 @@ Kooli hoovis saab sügisest olema kahe puutetundliku ekraaniga infokiosk. Meie p
 ## Ametikooli sümboolika
 
 - https://ametikool.ee/et/kooli-sumboolika
+
 - Seni kasutuses olnud kirjad
-    - Calibri – dokumentides ja kooli logol
-    - Signika – http://ancymonic.com/projects/Signika 
+    - Calibri – dokumentides ja kooli logol. pole veebifonti
+    - Signika – http://ancymonic.com/projects/Signika suunaviitadel ja tähtedel. veebifont
+    - võib pakkuda uusi variante
 - värvide, fontide jne valikul võib/tuleks teha (põhjendatud) muudatusi
 
 
