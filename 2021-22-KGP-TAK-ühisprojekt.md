@@ -78,6 +78,10 @@ Kooli hoovis saab sügisest olema kahe puutetundliku ekraaniga infokiosk. Meie p
 - **muudetavad teated** - sisuhaldus, kus saab muuta tekste/pilte/graafikat 
 - **majajuht** - interaktiivne majajuht 
 
+### ÕKSAD info
+
+- https://drive.google.com/drive/folders/1E9teXW783zBt0iCKZy0yup7F4xhP3-3b?usp=sharing
+
 
 ## Ametikooli sümboolika
 
