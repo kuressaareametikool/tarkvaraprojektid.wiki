@@ -15,11 +15,11 @@ Kooli hoovis saab sügisest olema kahe puutetundliku ekraaniga infokiosk. Meie p
    - tiimi liikmetega tutvumine
    - briifist aru saamine 
    - tekkivate küsimuste **kirja panemine**
-- 10.30 asdasd
+- ...
 
 #### 17. mai
-- see
-- ja teine
+- 8.30-9.00 teise päeva algus
+- ...
 - 14.00 projekti tulemuste esitlemine tiimide kaupa
 
 
@@ -75,8 +75,8 @@ Kooli hoovis saab sügisest olema kahe puutetundliku ekraaniga infokiosk. Meie p
 ### Moodulid
 
 - **reklaamikarussell** - valmis kujundatud pilt/video
-- **muudetavad teated** - sisuhaldus, kus saab muuta tekste/pilte/graafikat (vaja lahti kirjutada)
-- **majajuht** - interaktiivne majajuht (vaja lahti kirjutada)
+- **muudetavad teated** - sisuhaldus, kus saab muuta tekste/pilte/graafikat 
+- **majajuht** - interaktiivne majajuht 
 
 
 ## Ametikooli sümboolika
