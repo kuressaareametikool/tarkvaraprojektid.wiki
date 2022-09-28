@@ -1,12 +1,9 @@
 # Eesmärgid: 
-* projektihaldus/protsess/töövõted
+* tööprotsess/töövõted/töövahendid
 * tiimitöö
 * analüüs/planeerimine 
-* Github
-* HTML
-* CSS
-* JS
-
+* GitHub
+* HTML/CSS/JS
 
 #[Tiimid](https://docs.google.com/spreadsheets/d/1Pe0aYmTbHNvgwur4ynyPLUYFTQNNRPIPsChYHj7e9gU/edit?usp=sharing)
 
@@ -21,9 +18,8 @@
 # Ajakava
 * K 12:45 - ...
   * **12:45** Ülesande tutvustus ruumis **K208**
-  * Tiimide kohtumine, tutvumine, küsimuste püstitamine ja välja kirjutamine, suhtluskanalite ja töövahendite kokku leppimine ja seadistamine  
-  * Tiim loob repo 
-  * Repo link saada Slackis Andrusele  
+  * Tiimide moodustamine, ruumi valimine, tutvumine, suhtluskanalite ja töövahendite kokku leppimine ja seadistamine  
+  * Tiim loob repo, repo link saada Slackis Andrusele  
   * Tööülesande valimine, ülesande analüüs ja planeerimine, wireframe koostamine jne  
   * Töö käib  
 
@@ -38,7 +34,7 @@
 <br>
 
 # U:lesande püstitus  
-  * Luua hariduslik rakendus või mäng
+  * Luua hariduslik rakendus või mäng:
     * Maailma riikide lippude õppimine
     * Kella õppimine
     * Tähtede ja numbrite õppimine
@@ -56,8 +52,8 @@
     * Rakenduse käivitamine lokaalses arenduskeskonnas  
     * Testimine  
   * Kursused - TAK-20 ja TA-21  
-    * Tarkvaraarenduse meeskonna tööprotsessi tutvustus esmakursuslatele  
     * Esimese kursuse juhendamine ja abistamine  
+    * Tarkvaraarenduse meeskonna tööprotsessi tutvustus esmakursuslatele  
     * HTML, CSS, JavaScript  
 
 <br>
