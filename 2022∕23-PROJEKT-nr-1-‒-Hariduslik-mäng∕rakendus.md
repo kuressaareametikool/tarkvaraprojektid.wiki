@@ -38,6 +38,7 @@
     * Maailma riikide lippude õppimine
     * Kella õppimine
     * Tähtede ja numbrite õppimine
+    * Morse keele õppimine  
 
 <br>
 
