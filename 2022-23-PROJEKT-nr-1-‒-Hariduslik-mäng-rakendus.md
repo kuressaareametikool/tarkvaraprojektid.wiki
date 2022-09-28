@@ -62,19 +62,17 @@
 
 <br>
 
-# Esitlus  
-  * Aega **15 minutit**, mille jooksul esitleb iga lõigu esindaja järgnevat  
-    * Wireframe  
-    * Rakendus  
-    * GitHubi projekt  
+## Esitlus  
+  * Aega **10 minutit**
     * Readme  
     * Iga tiimi liige peab sõna võtma 
   * Slaidide asemel Readme, mis sisaldab  
     * Tiimi liikmete nimed  
-    * Link Figmale (avalik!)  
-    * Link rakendusele  
-    * Iga tiimi liikme nime ja vastuseid kolmele küsimusele  
-      * Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas  
+    * Lühikokkuvõte töökäigust  
+    * Töövahendite loetelu  
+    * Kas aja planeerimine vastas tegelikussele  
+    * Iga tiimi liikme nime ja vastuseid kolmele küsimusele (oluline on analüüsida enda tegevust selle projekti jooksul)  
+      * Kuidas rakendad selles projektis õpitut järgmistes arendusprojektides    
       * Üks pehme oskus, mida õppisin ja endas arendasin  
       * Üks tehniline oskus, mida õppisin ja endas arendasin  
  * Esitlus tuleb üle kanda ka MS Teams's 
