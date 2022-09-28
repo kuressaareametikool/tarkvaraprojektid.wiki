@@ -27,8 +27,9 @@
   * Töö käib  
 
 * R 8:30 - ...
-  * **9:00** on repo main harus veavaba versioon, mida on võimalik testida
-  * Töötava lahenduse kokku panek ja viimistlemine, failide upitamine, README faili koostamine, esitluse planeerimine
+  * **9:00** on repo main harus veavaba versioon, mida on võimalik testida  
+  * Töötava lahenduse kokku panek ja viimistlemine, failide upitamine, README faili koostamine, esitluse planeerimine  
+  * Töötava rakenduse link enne esitluste algust Andrusele Slacki  
   * **12:45** Esitlused **K208**
 
 <br>
