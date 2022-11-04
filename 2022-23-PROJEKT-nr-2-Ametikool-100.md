@@ -93,6 +93,7 @@ Tiimid
 
 ###  Nuggetts
 * https://github.com/Aren4A/KAK-Portfoolio
+* https://www.figma.com/file/6RN4NrinD2dTtDWOHaHFs1/KAK-Portfoolio?node-id=0%3A1
 
 ###  Evert ja 2 draakonit
 * https://github.com/Mannicoon/Ametikool-100
