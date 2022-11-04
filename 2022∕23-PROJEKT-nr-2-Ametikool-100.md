@@ -8,7 +8,7 @@ Eesmärgid:
     Figma Github
     HTML/CSS/JS
 
-#Tiimid
+#[Tiimid](https://docs.google.com/spreadsheets/d/1QT_jWEdbWPbou4p1n0IB_vRc8Mm3v29_/edit#gid=1082079725)
 
     Sisukord
 
