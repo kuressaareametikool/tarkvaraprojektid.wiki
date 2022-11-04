@@ -98,6 +98,7 @@ Tiimid
 
 ###  Evert ja 2 draakonit
 * https://github.com/Mannicoon/Ametikool-100
+* https://www.figma.com/file/vYp7wPv7BbdZCkuRtfdH7U/Ametikool-100?node-id=0%3A1
 
 ###  FluffyQuake
 * https://github.com/FluffyQuake/Tiim4-veebisait
@@ -113,6 +114,7 @@ Tiimid
 
 ###  Global President Raiko McSuperman
 * https://github.com/raikotoomsalu/projekt--ametikooli-portfoolio
+* https://www.figma.com/file/d48dq9IXtZinNxhLHMgGEL/Ametikool-100-2.0?node-id=0%3A1
 
 ###  Aavik
 * https://www.figma.com/file/A7QbEvQccutgwBl1vWuL6v/KAK100PORTFOOLIO-team-library?node-id=0%3A1
