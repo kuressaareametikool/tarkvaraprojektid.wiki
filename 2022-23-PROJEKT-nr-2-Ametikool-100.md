@@ -89,7 +89,8 @@ Esitlus
 
 Tiimid
 ###  99 Problems, but ladys aint one
-* https://github.com/GendroU/Ametikool-100
+* https://github.com/GendroU/Ametikool-
+* https://www.figma.com/file/6RN4NrinD2dTtDWOHaHFs1/KAK-Portfoolio?node-id=0%3A1
 
 ###  Nuggetts
 * https://github.com/Aren4A/KAK-Portfoolio
