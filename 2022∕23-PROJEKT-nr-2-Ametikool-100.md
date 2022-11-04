@@ -111,6 +111,7 @@ Tiimid
 
 ###  Freddy and the Krugers
 * https://github.com/freduard/2022-projekt-ryhm2/tree/main
+* https://www.figma.com/file/ARSBzBKp0mcT4TsEiMqtPl/Project2?node-id=0%3A1
 
 ###  Global President Raiko McSuperman
 * https://github.com/raikotoomsalu/projekt--ametikooli-portfoolio
