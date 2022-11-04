@@ -88,10 +88,10 @@ Esitlus
 
 
 Tiimid
-###  99 Problems, but b**** aint one
+###  99 Problems, but ladys aint one
 https://github.com/GendroU/Ametikool-100
 
-###  Nugetts
+###  Nuggetts
 https://github.com/Aren4A/KAK-Portfoolio
 
 ###  Evert ja 2 draakonit
@@ -108,7 +108,7 @@ https://www.figma.com/file/4seYwTyBm2Oc5FlCV7gWqo/portfoolio-tiim5?node-id=0%3A1
 ###  Freddy and the Krugers
 https://github.com/freduard/2022-projekt-ryhm2/tree/main
 
-###  Sildur Pildur
+###  Global President Raiko McSuperman
 https://github.com/raikotoomsalu/projekt--ametikooli-portfoolio
 
 ###  Aavik
