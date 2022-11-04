@@ -102,7 +102,11 @@ https://github.com/FluffyQuake/Tiim4-veebisait
 https://www.figma.com/file/wJoASKsPMVMqJa81V82j3O/Esimene-disain
 
 ###  Mister McLoho
+
+***
 https://github.com/RomelloLasn/tiim-5.git
+***
+
 https://www.figma.com/file/4seYwTyBm2Oc5FlCV7gWqo/portfoolio-tiim5?node-id=0%3A1
 
 ###  Freddy and the Krugers
@@ -113,4 +117,6 @@ https://github.com/raikotoomsalu/projekt--ametikooli-portfoolio
 
 ###  Aavik
 https://www.figma.com/file/A7QbEvQccutgwBl1vWuL6v/KAK100PORTFOOLIO-team-library?node-id=0%3A1
+***
+
 https://github.com/sander-aleks/KAK100Portfolio
