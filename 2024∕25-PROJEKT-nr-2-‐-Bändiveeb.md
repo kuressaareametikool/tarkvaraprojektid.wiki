@@ -17,13 +17,12 @@
 <br>
 
 # Ajakava
-* K 12:45 - ...
-  * **12:45** Ülesande tutvustus ruumis **K208**
-  * Tiimide kohtumine, tutvumine, küsimuste püstitamine ja välja kirjutamine, suhtluskanalite ja töövahendite kokku leppimine ja seadistamine  
-  * Tiim loob repo 
-  * Repo link saada Slackis Andrusele
-  * **15:00** Tiimi esindajate ja mentorite koosolek (ruum selgub jooksvalt) 
+* K 12:30 - ...
+  * **12:30** Ülesande tutvustus ruumis **K208**
+  * Tiimide kohtumine, tutvumine, teema valik, küsimuste püstitamine ja välja kirjutamine, suhtluskanalite ja töövahendite kokku leppimine ja seadistamine, tööjaotus, tehnoloogia valik  
   * Tööülesande valimine, ülesande analüüs ja planeerimine, wireframe koostamine jne  
+  * Tiim loob repo ja saadab lingi Andrusele  
+  * **15:00** Tiim on valmis tutvustama valitud tehnoloogiad õpetajatele  
   * Töö käib  
 
 * N 8:30 - ...
@@ -32,7 +31,7 @@
 * R 8:30 - ...
   * **9:00** on repo main harus veavaba versioon, mida on võimalik testida
   * Töötava lahenduse kokku panek ja viimistlemine, failide upitamine, README faili koostamine, esitluse planeerimine
-  * **12:45** Esitlused **K208**
+  * **12:30** Esitlused **K208**
 
 <br>
 
