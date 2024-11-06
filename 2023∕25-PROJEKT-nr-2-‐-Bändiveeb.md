@@ -1,20 +1,18 @@
 # Eesmärgid: 
-* projektihaldus/protsess/töövõted
-* tiimitöö
-* analüüs/planeerimine 
-* FIGMA kasutamine/prototüüpimine
-* Github
-* HTML
-* CSS
+* projektihaldus/protsess/töövõted  
+* tiimitöö  
+* analüüs/planeerimine (kasuta AI'd)
+* FIGMA kasutamine/prototüüpimine  
+* Github  
+* HTML/CSS/JS  
 
+#[Tiimid](htp)
 
-#[Tiimid](https://docs.google.com/spreadsheets/d/161uJ8-6UQv5FP9-Iz_PE3Uyx3E9NCIrbJnJ-GTqM4qI/edit#gid=0)
-
-> ### Sisukord
-> 1. [Ajakava](#ajakava)
-> 2. [Ülesande püstitus](#ulesande-püstitus)
-> 3. [Rollid](#rollid)
-> 4. [Esitlus](#esitlus)
+> ### Sisukord  
+> 1. [Ajakava](#ajakava)  
+> 2. [Ülesande püstitus](#ulesande-püstitus)  
+> 3. [Rollid](#rollid)  
+> 4. [Esitlus](#esitlus)  
 
 <br>
 
@@ -39,11 +37,7 @@
 <br>
 
 # U:lesande püstitus  
-  * Luua multikategelase/muinasjututegelase/tuntud inimese kohta käiv veebileht (one-roll-page? multi-page?), kus oleks vähemalt alljärgnevad alampunktid:
-    * Esileht 
-    * Tutvustus - ülevaade kellega tegu: pilt+tekst
-    * Saavutused - kõige mahukam ja pigem sektsioon, kus iga saavutus on pikemalt lahti kirjutatud
-    * Kontakt - üldkontaktandmed
+  * Luua bändi või artisti kohta käiv neljast lehest või sektsioonist koosnev veebileht (one-roll-page? multi-page?)  
   * Veebileht peaks olema kahes vaates: mobile-view ja desktop-view
 
 <br>
@@ -53,15 +47,14 @@
     * Idee välja töötamine ja analüüs  
     * Dokumenteerimine ja projekti haldamine 
     * Testimine  
-  * Kursused - TAK-20, TAK-21, TA-21  
+  * Kursused - TAK-24, TA-24  
     * Aru saada tööpõhimõtetest  
     * Analüüsi põhjal wireframe koostamine ja testimine  
     * Disainireeglite loomine  
     * Eelneva põhjal FIGMA, HTML ja CSS loomine  
     * Testimine  
-  * Kursused - TAK-19 ja TA-20  
+  * Kursused - TAK-24 ja TAK-23  
     * Esimese kursuse juhendamine ja abistamine  
-    * html, css
     * (JavaScript)  
 
 <br>
@@ -72,7 +65,7 @@
     * Rakendus  
     * GitHubi projekt  
     * Readme  
-    * Iga tiimi liige peab sõna võtma 
+    * Iga tiimi liige saab sõna 
   * Slaidide asemel Readme, mis sisaldab  
     * Tiimi liikmete nimed  
     * Link Figmale (avalik!)  
@@ -81,4 +74,3 @@
       * Kas oleksid tahtnud täita mingit muud ülesannet selles meeskonnas  
       * Üks pehme oskus, mida õppisin ja endas arendasin  
       * Üks tehniline oskus, mida õppisin ja endas arendasin  
- * Esitlus tuleb üle kanda ka MS Teams's 
