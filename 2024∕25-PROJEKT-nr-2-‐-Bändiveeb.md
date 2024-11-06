@@ -6,7 +6,7 @@
 * Github  
 * HTML/CSS/JS  
 
-#[Tiimid](htp)
+#[Tiimid](https://docs.google.com/spreadsheets/d/1nLCivGa78wR1eoB6BdLHmtEgY4_1dCK_6t5WHL1znI4/edit?usp=sharing)
 
 > ### Sisukord  
 > 1. [Ajakava](#ajakava)  
