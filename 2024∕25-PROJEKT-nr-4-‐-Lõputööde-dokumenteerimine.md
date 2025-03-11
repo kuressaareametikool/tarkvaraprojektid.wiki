@@ -1,8 +1,10 @@
-## Ülevaade: 
+## Ülevaade 
 Projekti eesmärk on toetada lõputööde dokumentasiooni koostamist, kasutades Atassiani tööriistu **Jira** & **Confluence**.  
 Projektis osalevad meeskonnad, mis koosnevad kursuste õpilastest. Järgmisel kevadel lõpetavatest kursuste TAK-23 ja TA-24, kes läbisid neid tööriistu tutvustava töötoa, kelle roll on olla tööriistade kasutamisega kursis ja olla juhendaja rollis. Lõpukursused TAK-22 ja TA-23, kellel on lõputöö idee.
 
-## Dokumenenteerimisnõuded:
+## [Tiimid](https://docs.google.com/spreadsheets/d/134Rxi7lIe6-lomHZNVNXYDGaggdf42NvoWQrClpumkE/edit?usp=sharing)
+
+## Dokumenenteerimisnõuded
 
 1. Tööde jaotamine ja jälgimine Jira-s
     * Piletite liikumine staatustes: Kõik piletid liiguvad järjekindlalt ühest staatusest teise (nt To Do, In Progress, In Review, Done).
@@ -34,7 +36,7 @@ Projektis osalevad meeskonnad, mis koosnevad kursuste õpilastest. Järgmisel ke
     * Iga Epic peaks sisaldama vähemalt 2-3 Taski, millel on alampiletid (Sub-taskid) ja kus on määratud selged eesmärgid.
     * Regulaarsed ülevaatused ja analüüs: Projekti jooksul peab olema vähemalt üks põhjalik ülevaatus, kus analüüsitakse projekti edenemist, plaani täitmist ja vajadusel tehakse muudatusi.
 
-## Nõuete lühendatud nimekiri:
+## Nõuete lühendatud nimekiri
 * Projektil on Jira board ja Confluence tööruum.
 * Jira boardil on vähemalt 3-5 Epic tüüpi piletit.
 * Igal Epic tüüpi piletil on vähemalt kaks alamülesannet (Sub-task).
