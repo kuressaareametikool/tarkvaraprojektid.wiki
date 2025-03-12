@@ -1,5 +1,5 @@
 ## Ülevaade 
-Projekti eesmärk on toetada lõputööde dokumentasiooni koostamist, kasutades Atassiani tööriistu **Jira** & **Confluence**.  
+Projekti eesmärk on toetada lõputööde dokumentatsiooni koostamist, kasutades Atassiani tööriistu **Jira** & **Confluence**.  
 Projektis osalevad meeskonnad, mis koosnevad kursuste õpilastest. Järgmisel kevadel lõpetavatest kursuste TAK-23 ja TA-24, kes läbisid neid tööriistu tutvustava töötoa, kelle roll on olla tööriistade kasutamisega kursis ja olla juhendaja rollis. Lõpukursused TAK-22 ja TA-23, kellel on lõputöö idee.
 
 ## [Tiimid](https://docs.google.com/spreadsheets/d/134Rxi7lIe6-lomHZNVNXYDGaggdf42NvoWQrClpumkE/edit?usp=sharing)
@@ -9,7 +9,7 @@ Projektis osalevad meeskonnad, mis koosnevad kursuste õpilastest. Järgmisel ke
 1. Tööde jaotamine ja jälgimine Jira-s
     * Piletite liikumine staatustes: Kõik piletid liiguvad järjekindlalt ühest staatusest teise (nt To Do, In Progress, In Review, Done).
     * Iga staadium peab olema täidetud enne järgmisse liikumist, tagades, et iga tegevus on lõpetatud enne, kui see edasi liigub.
-    * Igas piletis on kirjas tööülesanne koos eesmärkidega.
+    * Igas piletis on kirjas tööülesanne koos eesmärkidega. Lisaks võib piletis kirjas olla nõuded testimisele.
     * Ülesanded peavad olema määratletud nii, et neid saab lõpptulemuse põhjal kontrollida.
     * Prioriteedi määramine: Kõik piletitel on määratud prioriteet (nt Low, Medium, High), et meeskond saaks täpselt jälgida, mis on kõige tähtsam.
     * Kõikidel piletitel on määratud konkreetne tegija või tegijad, et tagada vastutus iga ülesande eest.
@@ -39,20 +39,18 @@ Projektis osalevad meeskonnad, mis koosnevad kursuste õpilastest. Järgmisel ke
 ## Nõuete lühendatud nimekiri
 * Projektil on Jira board ja Confluence tööruum.
 * Jira boardil on vähemalt 3-5 Epic tüüpi piletit.
-* Igal Epic tüüpi piletil on vähemalt kaks alamülesannet (Sub-task).
+* Igal Epic tüüpi piletil on vähemalt kaks alamülesannet (näiteks task või bug tüüpi).
 * Kõik piletid liiguvad järjekindlalt ühest staatusest teise (nt To Do, In Progress, In Review, Done).
 * Igas piletis on kirjas tööülesanne koos eesmärkidega.
-* Ülesanded on määratletud nii, et neid saab lõpptulemuse põhjal kontrollida.
-* Kõikidel piletitel on määratud prioriteet (nt Low, Medium, High).
-* Kõikidel piletitel on määratud konkreetne tegija või tegijad.
-* Loodud on vähemalt üks projektispetsiifiline piletitüüp (nt "Dokumentatsioon").
-* Iga arendus- ja ülesandepilet sisaldab testimisnõudeid ja testimise tulemusi.
+* Kõikidel piletitel on määratud prioriteedi väli (Priority) ja prioriteet (nt Low, Medium, High).
+* Kõikidel piletitel on määratud tegija (Assignee).
+* Loodud on vähemalt üks projektispetsiifiline piletitüüp (nt "Dokumentatsioon" või "Analüüs").
+* Iga arendus- ja ülesandepilet sisaldab testimisnõudeid ja testimise tulemusi. Nt sammud, mida pileti valmimise tulemusena kindlasti testida tuleks.
 * Regulaarsete koosolekute protokollid on dokumenteeritud Confluence'is.
-* Meeskond on loonud lühikese materjali, kus tutvustatakse projekti eesmärki ja tulemusi.
-* Iga funktsionaalsuse jaoks on loodud testimisjuhendid ja lingitud Jira piletitega.
+* Meeskond on loonud lühikese materjali (Confluence leht), kus tutvustatakse projekti eesmärki ja tulemusi.
 * Kõik vead on dokumenteeritud Bug tüüpi piletites.
 * Igas bug-piletis on põhjalik kirjeldus, analüüs ja plaan vea parandamiseks.
-* Kõik meeskonnaliikmete vahelised arutelud ja muudatused on dokumenteeritud Jira kommentaarides.
+* Kõik meeskonnaliikmete vahelised arutelud on dokumenteeritud Jira kommentaarides.
 * Confluence struktuur on loogiline ja vajalik info on kergesti leitav.
 * Projekti eesmärgiks on õppida tarkvaraprojekti dokumeenteerima kasutades selleks Atassiani tööriistu Jira & Confluence.
 * Jira piletid on vajadusel seotud Confluence'i lehtedega (nt testimisjuhendid, kohtumiste protokollid).
